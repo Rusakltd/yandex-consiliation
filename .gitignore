@@ -1,0 +1,3 @@
+.env
+*.json
+new_logins_spend.py
